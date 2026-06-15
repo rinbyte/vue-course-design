@@ -1,0 +1,61 @@
+export const fish = [
+  // 春季
+  { name: '鳀鱼', en: 'Anchovy', sellPrice: 30, location: '海洋', season: 'spring', time: '全天', difficulty: 30, image: 'https://stardewvalleywiki.com/mediawiki/images/7/79/Anchovy.png' },
+  { name: '沙丁鱼', en: 'Sardine', sellPrice: 40, location: '海洋', season: 'spring', time: '6:00-19:00', difficulty: 30, image: 'https://stardewvalleywiki.com/mediawiki/images/0/04/Sardine.png' },
+  { name: '鲱鱼', en: 'Herring', sellPrice: 30, location: '海洋', season: 'spring', time: '全天', difficulty: 25, image: 'https://stardewvalleywiki.com/mediawiki/images/f/f1/Herring.png' },
+  { name: '太阳鱼', en: 'Sunfish', sellPrice: 30, location: '河流', season: 'spring', time: '6:00-19:00', difficulty: 30, image: 'https://stardewvalleywiki.com/mediawiki/images/5/56/Sunfish.png' },
+  { name: '小嘴鲈鱼', en: 'Smallmouth Bass', sellPrice: 50, location: '河流', season: 'spring', time: '全天', difficulty: 28, image: 'https://stardewvalleywiki.com/mediawiki/images/a/a5/Smallmouth_Bass.png' },
+  { name: '鲢鱼', en: 'Chub', sellPrice: 50, location: '河流', season: 'spring', time: '全天', difficulty: 35, image: 'https://stardewvalleywiki.com/mediawiki/images/b/bd/Chub.png' },
+  { name: '鲤鱼', en: 'Carp', sellPrice: 30, location: '湖泊', season: 'spring', time: '全天', difficulty: 15, image: 'https://stardewvalleywiki.com/mediawiki/images/a/a8/Carp.png' },
+  { name: '大比目鱼', en: 'Halibut', sellPrice: 80, location: '海洋', season: 'spring', time: '6:00-11:00', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/0/02/Halibut.png' },
+  { name: '鳗鱼', en: 'Eel', sellPrice: 85, location: '海洋', season: 'spring', time: '16:00-2:00', difficulty: 70, image: 'https://stardewvalleywiki.com/mediawiki/images/9/91/Eel.png' },
+  { name: '西鲱', en: 'Shad', sellPrice: 60, location: '河流', season: 'spring', time: '9:00-2:00', difficulty: 45, image: 'https://stardewvalleywiki.com/mediawiki/images/e/ef/Shad.png' },
+  // 夏季
+  { name: '金枪鱼', en: 'Tuna', sellPrice: 100, location: '海洋', season: 'summer', time: '6:00-19:00', difficulty: 70, image: 'https://stardewvalleywiki.com/mediawiki/images/c/c5/Tuna.png' },
+  { name: '红鲻鱼', en: 'Red Mullet', sellPrice: 75, location: '海洋', season: 'summer', time: '6:00-19:00', difficulty: 55, image: 'https://stardewvalleywiki.com/mediawiki/images/f/f2/Red_Mullet.png' },
+  { name: '河豚', en: 'Pufferfish', sellPrice: 200, location: '海洋', season: 'summer', time: '12:00-16:00', difficulty: 80, image: 'https://stardewvalleywiki.com/mediawiki/images/b/ba/Pufferfish.png' },
+  { name: '虹鳟鱼', en: 'Rainbow Trout', sellPrice: 65, location: '河流', season: 'summer', time: '6:00-19:00', difficulty: 45, image: 'https://stardewvalleywiki.com/mediawiki/images/1/14/Rainbow_Trout.png' },
+  { name: '鲟鱼', en: 'Sturgeon', sellPrice: 200, location: '湖泊', season: 'summer', time: '6:00-19:00', difficulty: 78, image: 'https://stardewvalleywiki.com/mediawiki/images/4/42/Sturgeon.png' },
+  { name: '章鱼', en: 'Octopus', sellPrice: 150, location: '海洋', season: 'summer', time: '6:00-13:00', difficulty: 95, image: 'https://stardewvalleywiki.com/mediawiki/images/5/5a/Octopus.png' },
+  { name: '大海参', en: 'Super Cucumber', sellPrice: 250, location: '海洋', season: 'summer', time: '18:00-2:00', difficulty: 80, image: 'https://stardewvalleywiki.com/mediawiki/images/d/d5/Super_Cucumber.png' },
+  { name: '麻哈脂鲤', en: 'Dorado', sellPrice: 100, location: '河流', season: 'summer', time: '6:00-19:00', difficulty: 78, image: 'https://stardewvalleywiki.com/mediawiki/images/1/18/Dorado.png' },
+  { name: '红鲷鱼', en: 'Red Snapper', sellPrice: 50, location: '海洋', season: 'summer', time: '6:00-19:00', difficulty: 40, image: 'https://stardewvalleywiki.com/mediawiki/images/d/d3/Red_Snapper.png' },
+  { name: '狗鱼', en: 'Pike', sellPrice: 100, location: '河流', season: 'summer', time: '全天', difficulty: 60, image: 'https://stardewvalleywiki.com/mediawiki/images/3/31/Pike.png' },
+  { name: '罗非鱼', en: 'Tilapia', sellPrice: 75, location: '海洋', season: 'summer', time: '6:00-14:00', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/7/73/Tilapia.png' },
+  // 秋季
+  { name: '鲑鱼', en: 'Salmon', sellPrice: 75, location: '河流', season: 'fall', time: '6:00-19:00', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/e/e0/Salmon.png' },
+  { name: '大眼鱼', en: 'Walleye', sellPrice: 105, location: '河流', season: 'fall', time: '12:00-2:00', difficulty: 45, image: 'https://stardewvalleywiki.com/mediawiki/images/0/05/Walleye.png' },
+  { name: '海参', en: 'Sea Cucumber', sellPrice: 75, location: '海洋', season: 'fall', time: '6:00-19:00', difficulty: 40, image: 'https://stardewvalleywiki.com/mediawiki/images/a/a9/Sea_Cucumber.png' },
+  { name: '午夜鲤鱼', en: 'Midnight Carp', sellPrice: 150, location: '湖泊', season: 'fall', time: '22:00-2:00', difficulty: 55, image: 'https://stardewvalleywiki.com/mediawiki/images/3/33/Midnight_Carp.png' },
+  { name: '虎纹鳟鱼', en: 'Tiger Trout', sellPrice: 150, location: '河流', season: 'fall', time: '6:00-19:00', difficulty: 60, image: 'https://stardewvalleywiki.com/mediawiki/images/0/01/Tiger_Trout.png' },
+  { name: '青花鱼', en: 'Albacore', sellPrice: 75, location: '海洋', season: 'fall', time: '6:00-11:00', difficulty: 60, image: 'https://stardewvalleywiki.com/mediawiki/images/e/e1/Albacore.png' },
+  { name: '鲶鱼', en: 'Catfish', sellPrice: 200, location: '河流', season: 'fall', time: '6:00-0:00', difficulty: 75, image: 'https://stardewvalleywiki.com/mediawiki/images/9/99/Catfish.png' },
+  // 冬季
+  { name: '河鲈', en: 'Perch', sellPrice: 55, location: '河流', season: 'winter', time: '全天', difficulty: 35, image: 'https://stardewvalleywiki.com/mediawiki/images/4/43/Perch.png' },
+  { name: '鱿鱼', en: 'Squid', sellPrice: 80, location: '海洋', season: 'winter', time: '18:00-2:00', difficulty: 75, image: 'https://stardewvalleywiki.com/mediawiki/images/8/81/Squid.png' },
+  { name: '蛇齿单线鱼', en: 'Lingcod', sellPrice: 120, location: '河流', season: 'winter', time: '全天', difficulty: 85, image: 'https://stardewvalleywiki.com/mediawiki/images/8/87/Lingcod.png' },
+  // 全年
+  { name: '鲷鱼', en: 'Bream', sellPrice: 45, location: '河流', season: 'all', time: '18:00-2:00', difficulty: 35, image: 'https://stardewvalleywiki.com/mediawiki/images/8/82/Bream.png' },
+  { name: '大嘴鲈鱼', en: 'Largemouth Bass', sellPrice: 100, location: '湖泊', season: 'all', time: '6:00-19:00', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/1/11/Largemouth_Bass.png' },
+  { name: '大头鱼', en: 'Bullhead', sellPrice: 75, location: '湖泊', season: 'all', time: '全天', difficulty: 46, image: 'https://stardewvalleywiki.com/mediawiki/images/d/db/Bullhead.png' },
+  // 矿井/特殊
+  { name: '鬼鱼', en: 'Ghostfish', sellPrice: 45, location: '矿井', season: 'all', time: '全天', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/7/72/Ghostfish.png' },
+  { name: '石鱼', en: 'Stonefish', sellPrice: 300, location: '矿井', season: 'all', time: '全天', difficulty: 65, image: 'https://stardewvalleywiki.com/mediawiki/images/0/03/Stonefish.png' },
+  { name: '冰柱鱼', en: 'Ice Pip', sellPrice: 500, location: '矿井', season: 'all', time: '全天', difficulty: 85, image: 'https://stardewvalleywiki.com/mediawiki/images/6/63/Ice_Pip.png' },
+  { name: '岩浆鳗鱼', en: 'Lava Eel', sellPrice: 700, location: '矿井', season: 'all', time: '全天', difficulty: 90, image: 'https://stardewvalleywiki.com/mediawiki/images/1/12/Lava_Eel.png' },
+  { name: '史莱姆鱼', en: 'Slimejack', sellPrice: 100, location: '突变虫穴', season: 'all', time: '全天', difficulty: 55, image: 'https://stardewvalleywiki.com/mediawiki/images/3/34/Slimejack.png' },
+  { name: '木跃鱼', en: 'Woodskip', sellPrice: 75, location: '秘密森林', season: 'all', time: '全天', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/9/97/Woodskip.png' },
+  { name: '虚空鲑鱼', en: 'Void Salmon', sellPrice: 150, location: '巫婆沼泽', season: 'all', time: '全天', difficulty: 80, image: 'https://stardewvalleywiki.com/mediawiki/images/a/ad/Void_Salmon.png' },
+  { name: '沙鱼', en: 'Sandfish', sellPrice: 75, location: '沙漠', season: 'all', time: '6:00-20:00', difficulty: 65, image: 'https://stardewvalleywiki.com/mediawiki/images/b/bb/Sandfish.png' },
+  { name: '蝎鲤鱼', en: 'Scorpion Carp', sellPrice: 150, location: '沙漠', season: 'all', time: '6:00-20:00', difficulty: 90, image: 'https://stardewvalleywiki.com/mediawiki/images/7/76/Scorpion_Carp.png' },
+  // 姜岛
+  { name: '黄貂鱼', en: 'Stingray', sellPrice: 180, location: '姜岛', season: 'all', time: '全天', difficulty: 80, image: 'https://stardewvalleywiki.com/mediawiki/images/3/3a/Stingray.png' },
+  { name: '狮子鱼', en: 'Lionfish', sellPrice: 100, location: '姜岛', season: 'all', time: '全天', difficulty: 50, image: 'https://stardewvalleywiki.com/mediawiki/images/b/bb/Lionfish.png' },
+  { name: '蓝铁饼鱼', en: 'Blue Discus', sellPrice: 120, location: '姜岛', season: 'all', time: '全天', difficulty: 60, image: 'https://stardewvalleywiki.com/mediawiki/images/e/ee/Blue_Discus.png' },
+  // 传奇鱼类
+  { name: '琵琶鱼', en: 'Angler', sellPrice: 900, location: '河流', season: 'fall', time: '6:00-11:00', difficulty: 85, image: 'https://stardewvalleywiki.com/mediawiki/images/b/bf/Angler.png' },
+  { name: '传说鱼', en: 'Legend', sellPrice: 11250, location: '湖泊', season: 'spring', time: '6:00-8:00', difficulty: 110, image: 'https://stardewvalleywiki.com/mediawiki/images/1/10/Legend.png' },
+  { name: '变态鱼', en: 'Mutant Carp', sellPrice: 1000, location: '下水道', season: 'all', time: '全天', difficulty: 80, image: 'https://stardewvalleywiki.com/mediawiki/images/c/cb/Mutant_Carp.png' },
+  // 蟹笼
+  { name: '龙虾', en: 'Lobster', sellPrice: 120, location: '海洋', season: 'all', time: '全天', difficulty: 50, trap: true, image: 'https://stardewvalleywiki.com/mediawiki/images/9/9f/Lobster.png' },
+]
